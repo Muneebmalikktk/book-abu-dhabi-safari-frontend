@@ -1,3 +1,4 @@
+
 import Evening_Desert_Safari_Abu_Dhabi from "../assets/images/Evening_Desert_Safari_Abu_Dhabi.jpg";
 import Luxury_Desert_Safari_Abu_Dhabi from "../assets/images/Luxury_Desert_Safari_Abu_Dhabi.webp";
 import Desert_Safari_with_Quad_Bike from "../assets/images/Desert_Safari_with_Quad_Bike.webp";
@@ -48,7 +49,10 @@ export const safariPackages = [
       { label: "Child", amount: "65 AED" },
       { label: "Adult", amount: "75 AED" },
     ],
-    features: eveningFeatures,
+    features: [
+      "Pick up from Al Wahda Mall and Safeer Center",
+      ...eveningFeatures.slice(1),
+    ],
   },
   {
     id: "luxury-desert-safari",
